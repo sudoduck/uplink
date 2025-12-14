@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uplink — Bulk URL Scanner</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="https://raw.githubusercontent.com/favicon.ico">
+
+
+<header>
+  <div class="header-left">
+    <h1>Uplink</h1>
+    <span class="version">v2.0.0</span>
+  </div>
+  <div class="header-right">
+    <a href="https://github.com/yourrepo" target="_blank">GitHub</a>
+    <a href="#">Docs</a>
+    <a href="#">Issues</a>
+  </div>
+</header>
+
+<main>
+  <section class="input-panel">
+    <h2>Enter URLs</h2>
+    <textarea id="urlInput" placeholder="https://example.com
+https://another.com"></textarea>
+    <div class="options">
+      <label>Timeout (ms): <input type="number" id="timeoutInput" value="8000"></label>
+      <label>Retries: <input type="number" id="retryInput" value="1"></label>
+    </div>
+    <div class="buttons">
+      <button id="scanBtn">Run Availability Scan</button>
+      <button id="pauseBtn">Pause Scan</button>
+      <button id="clearBtn">Clear Results</button>
+    </div>
+    <div id="progressContainer">
+      <div id="progressBar"></div>
+    </div>
+    <div id="scanCounter"></div>
+    <div class="legend">
+      <span class="ok">✅ Online</span>
+      <span class="fail">❌ Offline</span>
+      <span class="timeout">⏱ Timeout</span>
+      <span class="blocked">🔒 Blocked</span>
+      <span class="invalid">⚠️ Invalid</span>
+    </div>
+  </section>
+
+  <section class="output-panel">
+    <h2>Results</h2>
+    <input type="text" id="searchInput" placeholder="Search URL...">
+    <table id="resultsTable">
+      <thead>
+        <tr>
+          <th data-sort="url">URL</th>
+          <th data-sort="status">Status</th>
+          <th data-sort="httpCode">HTTP Code</th>
+          <th data-sort="time">Response Time</th>
+          <th data-sort="retries">Retries</th>
+          <th data-sort="timestamp">Timestamp</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="export-buttons">
+      <button id="exportCSV">Export CSV</button>
+      <button id="copyResults">Copy Results</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Uplink is client-side only. Results may be affected by CORS, firewalls, or server rate limiting.</p>
+  <p>© 2025 Uplink — MIT Licensed</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+<script src="./script.js" type="module"></script></body></html>

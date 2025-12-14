@@ -1,0 +1,36 @@
+* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+body { margin:0; background:#0b1220; color:#e5e7eb; }
+a { color:#3b82f6; text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+header { display:flex; justify-content:space-between; align-items:center; padding:12px 30px; background:#020617; border-bottom:1px solid #1e293b; }
+.header-left h1 { margin:0; font-size:1.8rem; display:inline; }
+.version { margin-left:10px; color:#9ca3af; font-size:0.9rem; }
+.header-right a { margin-left:20px; font-size:0.95rem; }
+
+main { display:flex; flex-wrap:wrap; max-width:1200px; margin:40px auto; gap:30px; padding:0 20px; }
+.input-panel, .output-panel { background:#020617; padding:20px; border-radius:8px; flex:1 1 400px; }
+textarea { width:100%; height:180px; padding:12px; font-size:14px; background:#0f172a; border:1px solid #1e293b; color:#e5e7eb; border-radius:6px; resize:vertical; font-family:ui-monospace, monospace; }
+.options { margin:12px 0; display:flex; gap:20px; flex-wrap:wrap; }
+.options label { font-size:14px; }
+.buttons { display:flex; gap:12px; margin-top:8px; flex-wrap:wrap; }
+button { padding:10px 16px; font-size:14px; background:#2563eb; color:white; border:none; border-radius:6px; cursor:pointer; }
+button:hover { background:#1d4ed8; }
+
+#progressContainer { width:100%; height:10px; background:#1e293b; border-radius:6px; margin-top:12px; overflow:hidden; }
+#progressBar { height:10px; width:0%; background:#22c55e; transition:width 0.2s; }
+
+.legend { margin-top:12px; font-size:13px; display:flex; gap:12px; flex-wrap:wrap; }
+.ok { color:#16a34a; } .fail { color:#dc2626; } .timeout { color:#eab308; } .blocked { color:#f97316; } .invalid { color:#facc15; }
+
+table { width:100%; border-collapse:collapse; margin-top:20px; font-size:14px; }
+thead { background:#1e293b; }
+th, td { padding:10px 12px; border-bottom:1px solid #1e293b; text-align:left; cursor:default; }
+td:first-child { font-family:ui-monospace, monospace; word-break:break-all; }
+tbody tr:hover { background:#1e293b; }
+
+#searchInput { width:100%; padding:8px; margin-bottom:8px; background:#0f172a; border:1px solid #1e293b; color:#e5e7eb; border-radius:6px; }
+
+.export-buttons { margin-top:12px; display:flex; gap:10px; }
+
+footer { text-align:center; color:#9ca3af; font-size:13px; padding:20px; border-top:1px solid #1e293b; margin-top:40px; }
